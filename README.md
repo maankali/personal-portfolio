@@ -1,40 +1,26 @@
+# Mohamed Abdikariin Abdulle — Portfolio
 
-# Mohamed's Personal Portfolio
+Personal portfolio and five frontend demo projects.
 
-Welcome to my personal portfolio website!
+## About
+Information Technology student at SIMAD University, Mogadishu, Somalia. Interested in web development, software engineering, and AI/ML.
 
-## About Me
-I am an Information Technology student at SIMAD University,
-interested in Web Development, Software Engineering,
-and Artificial Intelligence.
+## Portfolio
+Live site: https://maankali.github.io/personal-portfolio/
 
-## Technologies Used
-- HTML5
-- CSS3
-- JavaScript
+## Projects
+- [QueueSmart](projects/queuesmart/) — digital queue interface demo.
+- [FitZone](projects/fitzone/) — responsive gym landing page.
+- [TaskFlow](projects/taskflow/) — browser-based task manager using localStorage.
+- [WeatherNow](projects/weather/) — weather dashboard UI with demo data.
+- [GradeTrack](projects/grades/) — student marks and grade calculator.
 
-## Features
-- Responsive navigation
-- About Me section
-- Technical skills
-- Project cards
-- Contact form
-- Responsive layout
+## Technologies
+HTML5, CSS3, JavaScript, Python, Git and GitHub.
 
-## Project Structure
+## Run locally
+Clone this repository and open index.html in a browser. Each project has its own folder and README.
 
-my-portfolio/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-
-## Run Locally
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open index.html in your browser.
-
-## Author
-Mohamed Abdikariin Abdulle
-
+## Contact
+Email: maxamedcabdikariin38@gmail.com  
 GitHub: https://github.com/maankali
