@@ -1,23 +1,58 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Portfolio of Mohamed Abdikariin Abdulle, IT student and web developer.">
-<title>Mohamed Abdikariin | Portfolio</title><link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mohamed Abdikariin Abdulle — web developer and Information Technology student. Explore projects in JavaScript, Python and AI/ML.">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:title" content="Mohamed Abdikariin | Web Developer Portfolio">
+<meta property="og:description" content="Practical web projects, skills and ways to get in touch.">
+<meta property="og:type" content="website">
+<title>Mohamed Abdikariin | Web Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header"><a class="brand" href="#home">Mohamed<span>.</span></a><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
-<main>
-<section class="hero" id="home"><p class="eyebrow">INFORMATION TECHNOLOGY · WEB DEVELOPMENT</p><h1>Building useful things<br><span>for the web.</span></h1><p class="lead">I'm Mohamed Abdikariin Abdulle, an IT student at SIMAD University exploring web development, software engineering and AI/ML.</p><div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button secondary" href="mailto:maxamedcabdikariin38@gmail.com">Contact me</a></div></section>
-<section id="about" class="section"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious learner. Practical builder.</h2><p class="section-copy">I enjoy turning ideas into simple, accessible digital experiences. I am continuously improving my skills through hands-on projects and structured learning.</p></section>
-<section id="skills" class="section"><p class="eyebrow">TOOLS I USE</p><h2>Skills & technologies</h2><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Git & GitHub</span><span>Pandas</span><span>AI / ML fundamentals</span></div></section>
-<section id="projects" class="section"><p class="eyebrow">SELECTED WORK</p><h2>Projects</h2><div class="grid">
-<article class="card"><div class="number">01</div><h3>QueueSmart</h3><p>A digital queue interface concept for service organizations.</p><a href="projects/queuesmart/">View project →</a></article>
-<article class="card"><div class="number">02</div><h3>FitZone</h3><p>A bold, responsive landing page concept for a fitness gym.</p><a href="projects/fitzone/">View project →</a></article>
-<article class="card"><div class="number">03</div><h3>TaskFlow</h3><p>A lightweight task manager that saves tasks in the browser.</p><a href="projects/taskflow/">View project →</a></article>
-<article class="card"><div class="number">04</div><h3>WeatherNow</h3><p>A weather dashboard interface populated with clearly marked demo data.</p><a href="projects/weather/">View project →</a></article>
-<article class="card"><div class="number">05</div><h3>GradeTrack</h3><p>A student marks tracker with average and pass/fail calculations.</p><a href="projects/grades/">View project →</a></article>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="#home" aria-label="Mohamed Abdikariin home">Mohamed<span>.</span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<section class="hero" id="home">
+<div class="hero-content"><p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES · MOGADISHU, SOMALIA</p>
+<h1>Building useful things<br><span>for the web.</span></h1>
+<p class="lead">I'm <strong>Mohamed Abdikariin Abdulle</strong>, an Information Technology student at SIMAD University focused on web development, practical software projects and AI/ML.</p>
+<div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button secondary" href="mailto:maxamedcabdikariin38@gmail.com">Contact me</a></div>
+<div class="hero-meta"><span>HTML · CSS · JavaScript</span><span>Learning by building</span></div></div>
+<div class="hero-card" aria-label="Developer profile summary"><div class="terminal-top"><i></i><i></i><i></i><span>developer.js</span></div><pre><code><span class="code-muted">const</span> developer = {
+  name: <span class="code-green">"Mohamed"</span>,
+  role: <span class="code-green">"Web Developer"</span>,
+  learning: [
+    <span class="code-green">"JavaScript"</span>,
+    <span class="code-green">"Python"</span>,
+    <span class="code-green">"AI & ML"</span>
+  ],
+  mindset: <span class="code-green">"Keep building."</span>
+};</code></pre></div>
+</section>
+<section id="about" class="section two-col"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious learner.<br><span class="accent-text">Practical builder.</span></h2></div><div><p class="section-copy">I enjoy turning ideas into simple, accessible digital experiences. I build small projects to strengthen my skills, learn new technologies and solve everyday problems.</p><p class="section-copy">I am currently studying Information Technology at SIMAD University and developing my portfolio through hands-on work.</p><a class="text-link" href="mailto:maxamedcabdikariin38@gmail.com">Let's talk about an opportunity →</a></div></section>
+<section id="skills" class="section"><p class="eyebrow">MY TOOLKIT</p><h2>Skills & technologies</h2><p class="section-copy">Technologies I use or am actively developing through coursework and personal projects.</p><div class="skill-grid">
+<div class="skill-card"><span class="skill-icon">⌘</span><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript</p></div>
+<div class="skill-card"><span class="skill-icon">⚙</span><h3>Programming</h3><p>Python · JavaScript fundamentals</p></div>
+<div class="skill-card"><span class="skill-icon">▦</span><h3>Data & AI</h3><p>NumPy · Pandas · AI/ML fundamentals</p></div>
+<div class="skill-card"><span class="skill-icon">⌁</span><h3>Tools</h3><p>Git · GitHub · VS Code</p></div>
 </div></section>
-<section id="contact" class="section contact"><p class="eyebrow">LET'S CONNECT</p><h2>Have a project or opportunity?</h2><p>I'd be happy to hear from you.</p><a class="button primary" href="mailto:maxamedcabdikariin38@gmail.com">Email me</a><a class="github" href="https://github.com/maankali" target="_blank" rel="noreferrer">GitHub profile ↗</a></section>
-</main><footer>© 2026 Mohamed Abdikariin Abdulle · Built with HTML, CSS & JavaScript</footer>
+<section id="projects" class="section"><div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects I've built</h2></div><a class="text-link" href="https://github.com/maankali" target="_blank" rel="noopener noreferrer">All GitHub repositories ↗</a></div><div class="grid">
+<article class="card"><div class="card-top"><span class="number">01 / WEB APP</span><span class="project-mark">QS</span></div><h3>QueueSmart</h3><p>A digital queue interface concept for service organizations such as clinics and banks.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="projects/queuesmart/">Explore project <span>→</span></a></article>
+<article class="card"><div class="card-top"><span class="number">02 / LANDING PAGE</span><span class="project-mark">FZ</span></div><h3>FitZone</h3><p>A bold, responsive landing page concept for a modern fitness gym.</p><div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div><a href="projects/fitzone/">Explore project <span>→</span></a></article>
+<article class="card"><div class="card-top"><span class="number">03 / PRODUCTIVITY</span><span class="project-mark">TF</span></div><h3>TaskFlow</h3><p>A lightweight task manager with add, complete and delete actions, saved in the browser.</p><div class="tags"><span>JavaScript</span><span>LocalStorage</span></div><a href="projects/taskflow/">Explore project <span>→</span></a></article>
+<article class="card"><div class="card-top"><span class="number">04 / DASHBOARD</span><span class="project-mark">WN</span></div><h3>WeatherNow</h3><p>A weather dashboard UI demonstrating a clean layout and weather information cards.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="projects/weather/">Explore project <span>→</span></a></article>
+<article class="card"><div class="card-top"><span class="number">05 / CALCULATOR</span><span class="project-mark">GT</span></div><h3>GradeTrack</h3><p>A student marks tool that calculates averages and pass/fail results.</p><div class="tags"><span>JavaScript</span><span>Logic</span></div><a href="projects/grades/">Explore project <span>→</span></a></article>
+</div><p class="demo-note">These are learning and portfolio demonstrations. Features that require a backend or live API are labelled inside the individual projects.</p></section>
+<section class="cta-section"><p class="eyebrow">NEXT PROJECT, NEW OPPORTUNITY</p><h2>Have an idea in mind?</h2><p>I'm interested in junior opportunities, freelance projects and collaborations where I can learn and contribute.</p><a class="button primary" href="mailto:maxamedcabdikariin38@gmail.com?subject=Let's%20work%20together">Start a conversation ↗</a></section>
+<section id="contact" class="section contact"><p class="eyebrow">GET IN TOUCH</p><h2>Let's connect.</h2><p class="section-copy">The best way to reach me is by email. You can also explore my code on GitHub.</p><div class="contact-links"><a class="contact-item" href="mailto:maxamedcabdikariin38@gmail.com"><span>EMAIL</span><strong>maxamedcabdikariin38@gmail.com ↗</strong></a><a class="contact-item" href="https://github.com/maankali" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>github.com/maankali ↗</strong></a></div></section>
+</main><footer><span>© 2026 Mohamed Abdikariin Abdulle</span><a href="#home">Back to top ↑</a><span>Built with HTML, CSS & JavaScript</span></footer>
+<script src="script.js"></script>
 </body></html>
